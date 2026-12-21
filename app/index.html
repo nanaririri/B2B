@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>빌트인 시공 앱 화면</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="ui.css">
+</head>
+<body>
+<div id="app"></div>
+<!-- 공통 부품 · 실행기 -->
+<script src="ui.js"></script>
+<!-- 예시 데이터(가짜 값) -->
+<script src="data.js"></script>
+<!-- 화면 파일: 새 화면 파일을 만들면 여기 한 줄 더한다 (순서 = 작업대 목록 순서) -->
+<script src="screens/start.js"></script>
+<script src="screens/out.js"></script>
+<script src="screens/check.js"></script>
+<script src="screens/inbound.js"></script>
+<script src="screens/board.js"></script>
+<script src="screens/my.js"></script>
+<script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+<script>K.start();</script>
+</body>
+</html>
